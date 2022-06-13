@@ -1,6 +1,12 @@
 # Technical Writing Samples
 ## Udemy Self-paced course
 
+# Table of Content
+1.[Introduction](#Introduction)
+2.[Scope of Document](#Scope-of-Document)
+3.[Assumptions](#Assumptions)
+
+
 ![Designing image](https://github.com/AFumo/TechWritingSamples/blob/main/amelie-mourichon-wusOJ-2uY6w-unsplash.jpg)
 
 These are samples from Udemy Technical Writing course.

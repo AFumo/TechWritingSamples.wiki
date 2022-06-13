@@ -14,3 +14,5 @@ They are mostly for Software documentation.
 | Task| Use it to provide instructional information, answering the question "How to do this?" |
 |Reference |Use it to provide additional information, such as a table with reference values, or additional information  |
 
+To work with me: [afumo049@gmail.com](mailto:afumo049@gmail.com)
+

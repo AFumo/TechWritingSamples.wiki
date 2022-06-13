@@ -1,5 +1,8 @@
 # Technical Writing Samples
 ## Udemy Self-paced course
+
+![Designing image](https://github.com/AFumo/TechWritingSamples/blob/main/amelie-mourichon-wusOJ-2uY6w-unsplash.jpg)
+
 These are samples from Udemy Technical Writing course.
 They are mostly for Software documentation.
 
@@ -10,3 +13,4 @@ They are mostly for Software documentation.
 |Concept |Use it to provide conceptual information, answering the question "What is this?" |
 | Task| Use it to provide instructional information, answering the question "How to do this?" |
 |Reference |Use it to provide additional information, such as a table with reference values, or additional information  |
+
